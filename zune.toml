@@ -1,0 +1,63 @@
+# Zune Configuration
+
+[workspace]
+cwd = "."
+run_path = "src"
+
+[workspace.scripts]
+main = "src/main.luau"
+
+# Debug settings
+#  This affects the way Zune handles errors and debug information.
+[runtime]
+use_detailed_error = true
+
+# Compiling settings
+#  This affects all required files and the main file.
+[runtime.luau]
+debug_level = 2
+optimization_level = 1
+default_ncg = true
+
+# Formatter settings
+#  This affects the output of the formatter while printing.
+[format]
+max_depth = 4
+use_color = true
+table_address = true
+recursive_table = false
+sorted = false
+buffer_max_display = 48
+
+# FFlag settings for Luau
+#  You can use `zune luau list-fflags` to list all available FFlags.
+#[runtime.luau.fflags]
+#DebugCodegenOptSize = false
+
+# Features settings
+#  This affects the features that are enabled in Zune.
+#  mainly builtin libraries and features.
+#[runtime.features]
+#io = true
+#mem = true
+#fmt = true
+#luau = true
+#task = true
+#debug = true
+#ascii = true
+#serde = true
+#regex = true
+#config = true
+#crypto = true
+#random = true
+#require = true
+#testing = true
+#process = true
+#platform = true
+#fs = true
+#c = true
+#gpio = true
+#net = true
+#time = true
+#thread = true
+#hash = true

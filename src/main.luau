@@ -1,1 +1,7 @@
-print("Hello World!")
+--!strict
+
+function PrintHello()
+  return print("Hello, World!")
+end
+
+PrintHello()
