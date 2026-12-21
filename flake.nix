@@ -1,8 +1,13 @@
 {
-  description = "A very basic flake";
+  description = "A helper written in luaU";
 
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+    nixpkgs.url = "nixpkgs/nixos-unstable";
+
+    zune = {
+      url = "github:Scythe-Technology/zune";
+      flake = false;
+    };
   };
 
   outputs = inputs: {

@@ -2,20 +2,38 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797493581,
-        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
-        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+        "id": "nixpkgs",
+        "ref": "nixos-unstable",
+        "type": "indirect"
       }
     },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "zune": "zune"
+      }
+    },
+    "zune": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797811084,
+        "narHash": "sha256-mfuSE+vx0wMvOVQnzuEwNwVr9qPQd/2uckeVY9G55Mo=",
+        "owner": "Scythe-Technology",
+        "repo": "zune",
+        "rev": "f24bcb11609a5bc3ba6b4918a730c52bcd2e0f43",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Scythe-Technology",
+        "repo": "zune",
+        "type": "github"
       }
     }
   },
