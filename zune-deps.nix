@@ -18,14 +18,16 @@ linkFarm "zig-packages" [
     name = "N-V-__8AAETehwBzxnKWxm1XxFPbOj2wXBSgIhhZEYaZBF9n";
     path = fetchgit {
       url = "https://github.com/meta/zstd";
-      hash = "sha256-NFcmjM3iRcO69mSCmlEA8hptq/UCF/WJmFhmMBDii5Y=";
+      rev = "f51e6be603b4a801bff221f18929e93bd8d0eff5";
+      hash = "sha256-bzIcrgp7uYeJ+LEv6Nb9Nd41jGfJvUvDZ0nxQBu5Tvo=";
     };
   }
   {
     name = "N-V-__8AAFGDIwDTcH4LkfgaQe4QKorF41_ncZEsJkZpeEU5";
     path = fetchgit {
       url = "https://github.com/lz4/lz4";
-      hash = "sha256-obAI3gI6rAaMXPvIRGohPxGXH0wZgmvvHDImQEyVqQQ=";
+      rev = "aa4647fad575d01a874aaaadcdbe8e6a40e072f5";
+      hash = "sha256-ZuizCK3zcF4BEn5g9s0XhHOUvzgEFA4h66BM+bfUDSA=";
     };
   }
   {
@@ -40,6 +42,7 @@ linkFarm "zig-packages" [
     name = "N-V-__8AAIEWTgG-XTknoqtjUEBcTyiw-FRpofTwG7r8VGck";
     path = fetchgit {
       url = "https://github.com/luau-lang/luau";
+      rev = "658989e5a686c2983fc47bbf28c20a4733aef232";
       hash = "sha256-DxXIF5553e9wEQTABzwKVdsSPFC5INTsoDkWNf6If8s=";
     };
   }
@@ -71,7 +74,8 @@ linkFarm "zig-packages" [
     name = "pcre2-10.50.0-IZ6r6-nUigC6-wjniusyBH3hgWbkqDDrmsvJCjGYfxDW";
     path = fetchgit {
       url = "https://github.com/PCRE2Project/pcre2";
-      hash = "sha256-qCpE61hAqPyBzdjhN7vql3ZlDEwZm5f0ZJM8uJOeU7o=";
+      rev = "3ad38f96b143fb58311bd7cbf54b994a5bd23109";
+      hash = "sha256-52IdNexlhBTb3EB9J/Ny8eSyt8BLBOPTTWPISxjF11A=";
     };
   }
   {
@@ -110,7 +114,8 @@ linkFarm "zig-packages" [
     name = "zio-0.20.1-xHbVVI0wLwDgE2dXWDCWH0UfCQYEhnBYHs1Td12oAGeR";
     path = fetchgit {
       url = "https://github.com/lalinsky/zio";
-      hash = "sha256-QiWcb438eoxAobsLVfo4jRK79/Vpw8F7HK2xnR+CJO8=";
+      rev = "c0a6b5877c9bbc71d2d2c0b3374ce7fa61a4ec12";
+      hash = "sha256-YLVhLspLQRvU6GVxYTWStUUkakMSs3SyII1xkVZbrww=";
     };
   }
   {

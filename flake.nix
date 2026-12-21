@@ -63,6 +63,8 @@
             pname = "compli-tools";
             version = "0.1.0";
 
+            dontStrip = true;
+
             src = ./src;
 
             nativeBuildInputs = [
@@ -70,19 +72,42 @@
             ];
 
             buildPhase = ''
-              runHook preBuild
+                runHook preBuild
 
-              export HOME="$(mktemp -d)"
+                export HOME="$(mktemp -d)"
 
-              zune bundle main.luau --out=cmpt
+                echo "=== Zune info ==="
+                zune info
 
-              runHook postBuild
+                echo "=== Source directory ==="
+                pwd
+                ls -la
+                stat main.luau
+
+                echo "=== Testing Zune statFile ==="
+
+                cat > nix-stat-test.luau <<'EOF'
+              local cwd = zune.io.cwd()
+              local st = cwd:statFile("main.luau", {
+                  follow_symlinks = true,
+              })
+
+              print("Kind:", st.kind)
+              print("Size:", st.size)
+              EOF
+
+                zune run nix-stat-test.luau
+
+                echo "=== Testing bundler ==="
+                zune bundle --verbose main.luau --out=cmpt
+
+                runHook postBuild
             '';
 
             installPhase = ''
               runHook preInstall
 
-              install -Dm755 compli-tools "$out/bin/cmpt"
+              install -Dm755 cmpt "$out/bin/cmpt"
 
               runHook postInstall
             '';
