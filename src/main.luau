@@ -1,6 +1,6 @@
 --!strict
-local WHITE = "\x1b[97m"
-local RESET = "\x1b[0m"
+local WHITE = "\27[97m"
+local RESET = "\27[0m"
 
 local counter = 0
 while true do
